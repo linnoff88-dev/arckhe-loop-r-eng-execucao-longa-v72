@@ -198,7 +198,7 @@
       "links": [
         { "t": "Claude Code: /goal (documentaçêo oficial)", "href": "https://code.claude.com/docs/en/goal", "icone": "lupa" },
         { "t": "templates/goal.md do kit (com a escala e as 5 perguntas)", "href": "https://github.com/linnoff88-dev/execucao-longa/blob/main/templates/goal.md", "icone": "arquivo" },
-        { "t": "Curso 1 da formaçêo: verificaçêo e evals", "href": "https://linnoff88-dev.github.io/arckhe-/", "icone": "check" },
+        { "t": "Curso 1 da formaçêo: verificaçêo e evals", "href": "https://linnoff88-dev.github.io/arckhe-loop-r-eng-execucao-longa-v72/arckhe-/", "icone": "check" },
         { "t": "Anthropic: Demystifying evals for AI agents (09/01/2026)", "href": "https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents", "icone": "grafico" }
       ]
     }

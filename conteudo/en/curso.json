@@ -1,7 +1,7 @@
 {
   "id": "loop-r-eng-execucao-longa-v72",
   "lang": "en",
-  "url": "https://linnoff88-dev.github.io/arckhe-/en/",
+  "url": "https://linnoff88-dev.github.io/arckhe-loop-r-eng-execucao-longa-v72/arckhe-/en/",
   "nome": "Long Run",
   "sub": "LOOP-R Engineering Track · course 2",
   "volta": {
@@ -13,7 +13,7 @@
     "t": "Long Run (open source)",
     "texto": "Templates, hook, headless loop, and measurement. Every command in the lessons comes from it, in the 10/18/2026 version.",
     "link": "Open the kit guide",
-    "href": "https://linnoff88-dev.github.io/arckhe-/guia/"
+    "href": "https://linnoff88-dev.github.io/arckhe-loop-r-eng-execucao-longa-v72/guia/"
   },
   "rodape": "ARCKHÉ AI · open and free content · ARCKHÉ Learning v7.2 format · LOOP-R Engineering Track, course 2 of 6 · <a href=\"https://eventos.ARCKHÉ.pro/loop-r-engenharia/en/\">eventos.ARCKHÉ.pro/loop-r-engenharia</a> · <a href=\"https://github.com/linnoff88-dev/execucao-longa\">execucao-longa kit on GitHub</a> · <a href=\"https://ARCKHÉ AI/\">ARCKHÉ AI</a>",
   "videos": {
@@ -23,7 +23,7 @@
       "mp4": "https://github.com/linnoff88-dev/execucao-longa-pratica/releases/download/video-v2.0.0/execucao-longa-pratica-completo-16x9.mp4",
       "vtt": "assets/vtt/execucao-longa-pratica.vtt",
       "poster": "assets/img/execucao-longa-pratica.jpg",
-      "pagina": "https://linnoff88-dev.github.io/arckhe-/videos/"
+      "pagina": "https://linnoff88-dev.github.io/arckhe-loop-r-eng-execucao-longa-v72/arckhe-/videos/"
     }
   },
   "inicio": {

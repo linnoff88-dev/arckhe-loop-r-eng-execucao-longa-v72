@@ -1,7 +1,7 @@
 {
   "id": "loop-r-eng-execucao-longa-v72",
   "lang": "pt-BR",
-  "url": "https://linnoff88-dev.github.io/arckhe-/",
+  "url": "https://linnoff88-dev.github.io/arckhe-loop-r-eng-execucao-longa-v72/arckhe-/",
   "nome": "Execuçêo Longa",
   "sub": "Formaçêo LOOP-R Engenharia · curso 2",
   "volta": {
@@ -13,7 +13,7 @@
     "t": "Execuçêo Longa (código aberto)",
     "texto": "Templates, hook, loop headless e mediçêo. Todo comando das aulas vem dele, na versêo de 18/10/2026.",
     "link": "Abrir o guia do kit",
-    "href": "https://linnoff88-dev.github.io/arckhe-/guia/"
+    "href": "https://linnoff88-dev.github.io/arckhe-loop-r-eng-execucao-longa-v72/guia/"
   },
   "rodape": "ARCKHÉ AI · conteúdo aberto e gratuito · formato ARCKHÉ Learning v7.2 · Formaçêo LOOP-R Engenharia, curso 2 de 6 · <a href=\"https://eventos.ARCKHÉ.pro/loop-r-engenharia/\">eventos.ARCKHÉ.pro/loop-r-engenharia</a> · <a href=\"https://github.com/linnoff88-dev/execucao-longa\">kit execucao-longa no GitHub</a> · <a href=\"https://ARCKHÉ AI/\">ARCKHÉ AI</a>",
   "videos": {
@@ -23,7 +23,7 @@
       "mp4": "https://github.com/linnoff88-dev/execucao-longa-pratica/releases/download/video-v2.0.0/execucao-longa-pratica-completo-16x9.mp4",
       "vtt": "assets/vtt/execucao-longa-pratica.vtt",
       "poster": "assets/img/execucao-longa-pratica.jpg",
-      "pagina": "https://linnoff88-dev.github.io/arckhe-/videos/"
+      "pagina": "https://linnoff88-dev.github.io/arckhe-loop-r-eng-execucao-longa-v72/arckhe-/videos/"
     }
   },
   "inicio": {

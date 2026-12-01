@@ -247,8 +247,8 @@
       "titulo": "Para ir além",
       "links": [
         { "t": "Kit execucao-longa no GitHub (README PT/EN/ES)", "href": "https://github.com/linnoff88-dev/execucao-longa", "icone": "git" },
-        { "t": "Guia visual do kit", "href": "https://linnoff88-dev.github.io/arckhe-/guia/", "icone": "camadas" },
-        { "t": "Curso 0 da formaçêo: anatomia do loop e estado fora do modelo", "href": "https://linnoff88-dev.github.io/arckhe-/", "icone": "lista" },
+        { "t": "Guia visual do kit", "href": "https://linnoff88-dev.github.io/arckhe-loop-r-eng-execucao-longa-v72/guia/", "icone": "camadas" },
+        { "t": "Curso 0 da formaçêo: anatomia do loop e estado fora do modelo", "href": "https://linnoff88-dev.github.io/arckhe-loop-r-eng-execucao-longa-v72/arckhe-/", "icone": "lista" },
         { "t": "Anthropic: harnesses para agentes de longa duraçêo (26/11/2025)", "href": "https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents", "icone": "lupa" }
       ]
     }

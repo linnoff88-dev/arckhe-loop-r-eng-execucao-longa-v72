@@ -220,8 +220,8 @@
       "titulo": "Para ir além",
       "links": [
         { "t": "Kit agente-claude-codex (skills session-handoff e prime)", "href": "https://github.com/linnoff88-dev/agente-claude-codex", "icone": "git" },
-        { "t": "Guia do kit agente-claude-codex", "href": "https://linnoff88-dev.github.io/arckhe-/guia/", "icone": "camadas" },
-        { "t": "Vídeo: Claude e Codex com o mesmo contexto", "href": "https://linnoff88-dev.github.io/arckhe-/videos/", "icone": "video" }
+        { "t": "Guia do kit agente-claude-codex", "href": "https://linnoff88-dev.github.io/arckhe-loop-r-eng-execucao-longa-v72/guia/", "icone": "camadas" },
+        { "t": "Vídeo: Claude e Codex com o mesmo contexto", "href": "https://linnoff88-dev.github.io/arckhe-loop-r-eng-execucao-longa-v72/arckhe-/videos/", "icone": "video" }
       ]
     }
   ]

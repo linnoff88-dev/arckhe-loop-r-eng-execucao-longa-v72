@@ -221,7 +221,7 @@
       "links": [
         { "t": "tools/medir-sessao.py", "href": "https://github.com/linnoff88-dev/execucao-longa/blob/main/tools/medir-sessao.py", "icone": "grafico" },
         { "t": "Pesquisa: claude-mem × recall (out/2026)", "href": "https://github.com/linnoff88-dev/execucao-longa/blob/main/docs/pesquisa-memoria-claude-mem-2026-10.md", "icone": "lupa" },
-        { "t": "Curso 5 da formaçêo: observabilidade e custo por ciclo no loop que aprende", "href": "https://linnoff88-dev.github.io/arckhe-/", "icone": "camadas" }
+        { "t": "Curso 5 da formaçêo: observabilidade e custo por ciclo no loop que aprende", "href": "https://linnoff88-dev.github.io/arckhe-loop-r-eng-execucao-longa-v72/arckhe-/", "icone": "camadas" }
       ]
     }
   ]
